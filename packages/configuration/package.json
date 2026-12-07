@@ -48,7 +48,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@feathersjs/feathers": "^5.0.50",
+    "@feathersjs/feathers": "^5.0.54",
     "config": "^5.0.1",
     "debug": "^4.4.3"
   },

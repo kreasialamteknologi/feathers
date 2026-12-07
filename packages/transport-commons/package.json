@@ -43,14 +43,14 @@
     "access": "public"
   },
   "dependencies": {
-    "@feathersjs/commons": "^5.0.50",
-    "@feathersjs/errors": "^5.0.50",
+    "@feathersjs/commons": "^5.0.54",
+    "@feathersjs/errors": "^5.0.54",
     "debug": "^4.4.3",
     "lodash": "^4.18.1",
     "radix-router": "^3.0.1"
   },
   "devDependencies": {
-    "@feathersjs/feathers": "^5.0.50",
+    "@feathersjs/feathers": "^5.0.54",
     "@types/debug": "^4.1.13",
     "@types/mocha": "^10.0.10",
     "@types/node": "^26.6.11",

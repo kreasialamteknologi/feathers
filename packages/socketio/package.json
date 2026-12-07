@@ -40,16 +40,16 @@
     "access": "public"
   },
   "dependencies": {
-    "@feathersjs/transport-commons": "^5.0.50",
+    "@feathersjs/transport-commons": "^5.0.54",
     "@types/socket.io": "^3.0.2",
     "debug": "^4.4.3",
     "socket.io": "^4.8.4",
     "uberproto": "^2.0.6"
   },
   "devDependencies": {
-    "@feathersjs/commons": "^5.0.50",
-    "@feathersjs/express": "^5.0.51",
-    "@feathersjs/feathers": "^5.0.50",
+    "@feathersjs/commons": "^5.0.54",
+    "@feathersjs/express": "^5.0.54",
+    "@feathersjs/feathers": "^5.0.54",
     "@feathersjs/tests": "^4.5.3",
     "@types/mocha": "^10.0.10",
     "@types/mongodb": "^4.0.7",

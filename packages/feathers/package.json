@@ -45,7 +45,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@feathersjs/commons": "^5.0.50",
+    "@feathersjs/commons": "^5.0.54",
     "debug": "^4.4.3",
     "events": "^3.3.0",
     "uberproto": "^2.0.6"

@@ -40,16 +40,16 @@
     "access": "public"
   },
   "dependencies": {
-    "@feathersjs/transport-commons": "^5.0.50",
+    "@feathersjs/transport-commons": "^5.0.54",
     "debug": "^4.4.3",
     "primus": "^8.0.9",
     "primus-emitter": "^3.1.1",
     "uberproto": "^2.0.6"
   },
   "devDependencies": {
-    "@feathersjs/commons": "^5.0.50",
-    "@feathersjs/express": "^5.0.51",
-    "@feathersjs/feathers": "^5.0.50",
+    "@feathersjs/commons": "^5.0.54",
+    "@feathersjs/express": "^5.0.54",
+    "@feathersjs/feathers": "^5.0.54",
     "@feathersjs/tests": "^4.5.3",
     "feathers-memory": "^4.1.0",
     "lodash": "^4.18.1",

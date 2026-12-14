@@ -40,17 +40,17 @@
     "access": "public"
   },
   "dependencies": {
-    "@feathersjs/commons": "^5.0.54",
-    "@feathersjs/errors": "^5.0.54",
-    "qs": "^6.17.1"
+    "@feathersjs/commons": "^5.0.56",
+    "@feathersjs/errors": "^5.0.56",
+    "qs": "^6.17.2"
   },
   "devDependencies": {
-    "@angular/common": "^22.3.2",
-    "@angular/core": "^22.3.2",
+    "@angular/common": "^22.3.3",
+    "@angular/core": "^22.3.3",
     "@angular/http": "^7.2.16",
-    "@angular/platform-browser": "^22.3.2",
-    "@feathersjs/express": "^5.0.54",
-    "@feathersjs/feathers": "^5.0.54",
+    "@angular/platform-browser": "^22.3.3",
+    "@feathersjs/express": "^5.0.56",
+    "@feathersjs/feathers": "^5.0.56",
     "@feathersjs/tests": "^4.5.3",
     "axios": "^1.22.0",
     "body-parser": "^2.4.0",

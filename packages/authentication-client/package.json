@@ -43,20 +43,20 @@
     "access": "public"
   },
   "dependencies": {
-    "@feathersjs/authentication": "^5.0.56",
-    "@feathersjs/commons": "^5.0.56",
-    "@feathersjs/errors": "^5.0.56",
-    "@feathersjs/feathers": "^5.0.56",
+    "@feathersjs/authentication": "^5.0.57",
+    "@feathersjs/commons": "^5.0.57",
+    "@feathersjs/errors": "^5.0.57",
+    "@feathersjs/feathers": "^5.0.57",
     "debug": "^4.4.3"
   },
   "devDependencies": {
-    "@feathersjs/authentication-local": "^5.0.56",
-    "@feathersjs/express": "^5.0.56",
+    "@feathersjs/authentication-local": "^5.0.57",
+    "@feathersjs/express": "^5.0.57",
     "@feathersjs/primus": "^4.5.15",
     "@feathersjs/primus-client": "^4.5.15",
-    "@feathersjs/rest-client": "^5.0.56",
-    "@feathersjs/socketio": "^5.0.56",
-    "@feathersjs/socketio-client": "^5.0.56",
+    "@feathersjs/rest-client": "^5.0.57",
+    "@feathersjs/socketio": "^5.0.57",
+    "@feathersjs/socketio-client": "^5.0.57",
     "@types/debug": "^4.1.13",
     "@types/mocha": "^10.0.10",
     "@types/node": "^26.6.12",
@@ -64,7 +64,7 @@
     "mocha": "^12.0.3",
     "shx": "^0.4.0",
     "ts-node": "^10.9.2",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "gitHead": "9b9f0f13387341bdd320f1e66feda828fca2c9f2"
 }
